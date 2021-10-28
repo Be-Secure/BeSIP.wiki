@@ -59,6 +59,7 @@ End Objective:
 3.  Additional topics
 
 Design/spec for Be-Secure components/artifacts
+
               1. Ansible role W.R.T CodeQL artifacts saving and pushing to GitHub/GitLab
 
               2. Env/template(BeSman) scripts for setting up the CodeQL
