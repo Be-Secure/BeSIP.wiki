@@ -18,7 +18,7 @@ End Objective:
                            * Todo: Run jenkins job and fine tone the CI/CD pipeline.
 
                     2. With cli mode
-
+                           * Todo: installing a codeql in the jenkins host.
 
                     3. As an extension (in IDE)
 
