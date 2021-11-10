@@ -10,7 +10,15 @@ End Objective:
 
                     1. With ci/cd
 
+                           * Todo: Creating a jenkins instance
+                           * Todo: Configuring git 
+                           * Todo: installing a codeql in the jenkins host or another host.
+                           * Todo: script script for partikular code scanning.
+                           * Todo: integrate script with jenkins 
+                           * Todo: Run jenkins job and fine tone the CI/CD pipeline.
+
                     2. With cli mode
+
 
                     3. As an extension (in IDE)
 
