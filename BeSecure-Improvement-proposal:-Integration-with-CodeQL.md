@@ -18,9 +18,13 @@ End Objective:
                            * Todo: Run jenkins job and fine tone the CI/CD pipeline.
 
                     2. With cli mode
-                           * Todo: installing a codeql in the jenkins host.
+                           * Todo: installing a CodeQL in the jenkins host.
 
                     3. As an extension (in IDE)
+
+                          * Todo: Install VScode
+                          * Todo: install the CodeQL plugin
+                          * Todo: Write run the query using run query space in provided by the plugin in ide.
 
             II) How do one configure CodeQL
 
