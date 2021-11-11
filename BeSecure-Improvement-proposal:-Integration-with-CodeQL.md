@@ -2,39 +2,51 @@
 End Objective:
               Create an env with CodeQL (BeSman env)
 
-#### Main Content:
+### Main Content:
 
-1 .  Study of CodeQL
+#### 1 .  Study of CodeQL
 
-              I) How do one use CodeQL
+* How do one use CodeQL
 
                     1. With CI/CD
 
-                        A: ToDos,
+                        A: ToDos
                            * Todo: Creating a Jenkins instance
                            * Todo: Configuring git related plugins
                            * Todo: Setting up a CodeQL instance on Same Jenkins instance or other instance. 
                            * Todo: Development of specific script for particular code scanning/language.
                            * Todo: Setting up a pipeline connecting git, Jenkins and CodeQL (with 'pool SCM' option)
                            * Todo: Run Jenkins job and fine tone the CI/CD pipeline.
+                           * Todo: Check the possibility of running as a CodeQL container. 
 
-                        B: User roles post implementation of CI/CD
+                        B: User action post implementation of CI/CD
                            * Commit code to the repository 
                            * Check the build status once the build completed.
                            * Check the Console output if in case of any errors. 
 
-                           
-
                     2. With cli mode
-                           * Todo: installing a CodeQL in the Jenkins host.
+                          A: ToDos
+                           * Todo: Installing a CodeQL in the host.
+                           * Todo: Setting up a CodeDB and QL query files (each for different language)
+                           * Todo: Execute the query against the contents in Code DB
+
+                          B: User action post implementation of Command line installation. 
+                           * Dump the code to be tested in CodeDB 
+                           * Create Query file
+                           * Execute CodeQL tool via command line  with Query file and code db directory as argument.
 
                     3. As an extension (in IDE)
+                          A: ToDos
+                          * Todo: Install VSCode/CodeQL plugin
+                          * Todo: Install and configure CodeQL plugin-cli for getting output through command line in
+                          * Todo: Connect code database with VSCode
+                          * Todo: Write/run the query using run query space in provided by the plugin in ide.
+                        
+                          B: User action post implementation of Command line installation.                         
+                          * Connect the code Directory to VSCode using QL plugin
+                          * Run the script
 
-                          * Todo: Install VSCode
-                          * Todo: install the CodeQL plugin
-                          * Todo: Write run the query using run query space in provided by the plugin in ide.
-
-            II) How do one configure CodeQL
+* How do one configure CodeQL
 
                    1. List of configuration files
 
@@ -42,7 +54,7 @@ End Objective:
 
  
 
-2.  Besman integration           
+#### 2.  Besman integration           
 
             I) How to bring up CodeQL inside BeSman
 
@@ -76,7 +88,7 @@ End Objective:
 
  
 
-3.  Additional topics
+#### 3.  Additional topics
 
 Design/spec for Be-Secure components/artifacts
 
