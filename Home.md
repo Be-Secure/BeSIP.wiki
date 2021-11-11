@@ -4,6 +4,11 @@ A repository for Be-Secure Improvement proposals
 This repository holding multiple proposals to integrate code scanning tools in Be-Secure platform. Current set of tools include,
 
 1. CodeQL
+     Language preference:
+       1. Python
+       2. JavaScript
+       3. Go
+       4. C/C++
 2. GitLab security
 3. Sonatype lift
 4. WhileSource Cure
