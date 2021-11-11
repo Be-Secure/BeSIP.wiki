@@ -42,7 +42,7 @@ End Objective:
                           * Todo: Connect code database with VSCode
                           * Todo: Write/run the query using run query space in provided by the plugin in ide.
                         
-                          B: User action post implementation of Command line installation.                         
+                          B: User action post implementation of VSCode plugin.                         
                           * Connect the code Directory to VSCode using QL plugin
                           * Run the script
 
