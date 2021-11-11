@@ -5,10 +5,11 @@ This repository holding multiple proposals to integrate code scanning tools in B
 
 1. CodeQL
      Language preference:
-       1. Python
-       2. JavaScript
-       3. Go
-       4. C/C++
+*         1. Python
+*         2. JavaScript
+*         3. Go
+*         4. C/C++
+     
 2. GitLab security
 3. Sonatype lift
 4. WhileSource Cure
