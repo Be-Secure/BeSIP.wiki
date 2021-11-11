@@ -8,21 +8,29 @@ End Objective:
 
               I) How do one use CodeQL
 
-                    1. With ci/cd
+                    1. With CI/CD
 
-                           * Todo: Creating a jenkins instance
-                           * Todo: Configuring git 
-                           * Todo: installing a codeql in the jenkins host or another host.
-                           * Todo: script script for partikular code scanning.
-                           * Todo: integrate script with jenkins 
-                           * Todo: Run jenkins job and fine tone the CI/CD pipeline.
+                        A: ToDos,
+                           * Todo: Creating a Jenkins instance
+                           * Todo: Configuring git related plugins
+                           * Todo: Setting up a CodeQL instance on Same Jenkins instance or other instance. 
+                           * Todo: Development of specific script for particular code scanning/language.
+                           * Todo: Setting up a pipeline connecting git, Jenkins and CodeQL (with 'pool SCM' option)
+                           * Todo: Run Jenkins job and fine tone the CI/CD pipeline.
+
+                        B: User roles post implementation of CI/CD
+                           * Commit code to the repository 
+                           * Check the build status once the build completed.
+                           * Check the Console output if in case of any errors. 
+
+                           
 
                     2. With cli mode
-                           * Todo: installing a CodeQL in the jenkins host.
+                           * Todo: installing a CodeQL in the Jenkins host.
 
                     3. As an extension (in IDE)
 
-                          * Todo: Install VScode
+                          * Todo: Install VSCode
                           * Todo: install the CodeQL plugin
                           * Todo: Write run the query using run query space in provided by the plugin in ide.
 
