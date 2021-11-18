@@ -87,8 +87,9 @@ properties (/home/vagrant/codeql_home/codeql/properties)
 java (/home/vagrant/codeql_home/codeql/java)
 ruby (/home/vagrant/codeql_home/codeql/ruby)
 
-
 ```
+Refer the link for more details
+[Getting started with CodeQL](https://codeql.github.com/docs/codeql-cli/getting-started-with-the-codeql-cli/)
 
 ### How to configure
 
@@ -105,6 +106,8 @@ codeql database create <database> --language=<language-identifier>
 
 `--language`: the identifier for the language to create a database for
 
+Refer the link for more details
+[Configure CodeQL](https://codeql.github.com/docs/codeql-cli/creating-codeql-databases/)
 
 #### 2.  Besman integration           
 
