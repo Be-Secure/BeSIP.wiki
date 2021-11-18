@@ -113,10 +113,26 @@ Refer the link for more details
 
 1. Install VS code
 2. Install plugin, CodeQL
-3. Place the code to be scanned and queries in the specified areas will be appear while clicking the plugin icon
+3. Place the code to be scanned and queries in the specified areas will be appear while clicking the plugin icon.
 
-Please refer below link for extended reading...
-[CodeQL for Visual Studio Code : more info ](https://codeql.github.com/docs/codeql-for-visual-studio-code/setting-up-codeql-in-visual-studio-code/)
+Please refer below link for extended reading.
+[CodeQL for Visual Studio Code : more info](https://codeql.github.com/docs/codeql-for-visual-studio-code/setting-up-codeql-in-visual-studio-code/)
+
+## CI-CD  set up: [Single instance approach]
+	1. Instance with below app/language installed: 
+		1. java-1.8*
+		1. Jenkins
+		2. Git 
+		3. codeQL 
+		
+	2. Actions flow:
+		1. Git repository change trigger event
+			a. clone repo
+			b. Initialize the CodqQL DB.
+					[note]: error prompt area
+			c. Trigger the codeql Scanning.
+			d. report from console
+
 
 #### 2.  Besman integration           
 
@@ -140,8 +156,6 @@ Please refer below link for extended reading...
 
           A Security assessment playbook comprise of playbook execution results from multiple scanning tools to the application under consideration, eg. Java Spring
 
- 
-
                 Security assessment playbook - Java  Spring  
 
                     [
@@ -151,7 +165,6 @@ Please refer below link for extended reading...
                     ]
 
  
-
 #### 3.  Additional topics
 
 Design/spec for Be-Secure components/artifacts
