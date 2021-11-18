@@ -6,12 +6,12 @@ Key Teams related with BeSIP:
 *   Projects which are tracked by Be-Secure
 *   Expecting atleast one pipeline for scanning 
 
-Untracked projects
+### Untracked projects
 
 *   Projects which are not coming under Be-Secure
 *   Create pipeline for such project 
 
-Partial opensource projects.  
+### Partial opensource projects.  
 
 *   Can be Tracked or untracked.
 *   It includes the OSS which contains non-open source part. 
