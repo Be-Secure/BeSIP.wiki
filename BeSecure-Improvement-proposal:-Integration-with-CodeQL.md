@@ -21,6 +21,9 @@ End Objective:
 | Ruby                  | `ruby`       |
 
 ## How one can set up the application 
+<p>
+### How to install application 
+</p>
 
  1. Download the CodeQL CLI zip package
 ```
@@ -63,9 +66,44 @@ Commands:
 ```
 4. Create a new CodeQL directory
 
-5. clone codeql-repo<br>
+5. Clone codeql-repo<br>
 	https://github.com/github/codeql
 
+7. Verify the CodeQL CLI setup
+
+```
+vagrant@node1:~/codeql_home/codeql$ ./codeql resolve languages
+
+
+javascript (/home/vagrant/codeql_home/codeql/javascript)
+csharp (/home/vagrant/codeql_home/codeql/csharp)
+python (/home/vagrant/codeql_home/codeql/python)
+html (/home/vagrant/codeql_home/codeql/html)
+go (/home/vagrant/codeql_home/codeql/go)
+cpp (/home/vagrant/codeql_home/codeql/cpp)
+xml (/home/vagrant/codeql_home/codeql/xml)
+csv (/home/vagrant/codeql_home/codeql/csv)
+properties (/home/vagrant/codeql_home/codeql/properties)
+java (/home/vagrant/codeql_home/codeql/java)
+ruby (/home/vagrant/codeql_home/codeql/ruby)
+
+
+```
+
+### How to configure
+
+For scanning the code base, CodeQL database is requried, 
+
+CodeQL analysis relies on extracting relational data from the code to be scanned. CodeQL databases contain all of the important information about a codebase, which can be analyzed by executing CodeQL queries against it. 
+
+Run below command for creating database
+```
+codeql database create <database> --language=<language-identifier>
+
+```
+`<database>`: a path to the new database to be created. This directory will be created when you execute the command—you cannot specify an existing directory.
+
+`--language`: the identifier for the language to create a database for
 
 
 #### 2.  Besman integration           
