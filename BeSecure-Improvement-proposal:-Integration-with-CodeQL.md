@@ -109,6 +109,15 @@ codeql database create <database> --language=<language-identifier>
 Refer the link for more details
 [Configure CodeQL](https://codeql.github.com/docs/codeql-cli/creating-codeql-databases/)
 
+## VScode form
+
+1. Install VS code
+2. Install plugin, CodeQL
+3. Place the code to be scanned and queries in the specified areas will be appear while clicking the plugin icon
+
+Please refer below link for extended reading...
+[CodeQL for Visual Studio Code : more info ](https://codeql.github.com/docs/codeql-for-visual-studio-code/setting-up-codeql-in-visual-studio-code/)
+
 #### 2.  Besman integration           
 
             I) How to bring up CodeQL inside BeSman
