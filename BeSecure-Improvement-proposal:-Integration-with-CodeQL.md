@@ -113,7 +113,7 @@ Refer the link for more details
 
 1. Install VS code
 2. Install plugin, CodeQL
-3. Place the code to be scanned and queries in the specified areas will be appear while clicking the plugin icon.
+3. Place the code to be scanned and queries in the specified areas which will be appear while clicking the plugin icon.
 
 Please refer below link for extended reading.
 [CodeQL for Visual Studio Code : more info](https://codeql.github.com/docs/codeql-for-visual-studio-code/setting-up-codeql-in-visual-studio-code/)
@@ -134,15 +134,29 @@ Please refer below link for extended reading.
 			d. report from console
 
 
-#### 2.  Besman integration           
+#### 2.  BeSman integration           
 
             I) How to bring up CodeQL inside BeSman
 
                    1. As plugin
+                         * Integrate VSCode tool while setting up BeSman environment.
+                         * Perform command line install of CodeQL plugin 
 
                    2. With cli
+                        * Download and install CodeQL and related repos.
+                        * Initialize The Database [shell script]
+                        * analyze the database [shell script]
+                        * Provide command for publish the playbook
 
                    3. As ci/cd
+                        * Extended version of cli mode
+                        * Along with cli mode configuration, there will be, 
+                              a. Jenkins [with plugin: Github]
+                              b. git
+                        * Integration should be set up by user. 
+
+
+  
 
            II) Setting up playbook for specific bes tech stack
 
