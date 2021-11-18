@@ -7,52 +7,66 @@ End Objective:
 #### 1 .  Study of CodeQL
 
 * How do one use CodeQL
+  
+## CLI form
+    1. Currently Supported language.
+| Language              | Identifier   |
+| --------------------- | ------------ |
+| C/C++                 | `cpp`        |
+| C#                    | `csharp`     |
+| Go                    | `go`         |
+| Java                  | `java`       |
+| JavaScript/TypeScript | `javascript` |
+| Python                | `python`     |
+| Ruby                  | `ruby`       |
 
-                    1. With CI/CD
+## How one can set up the application 
 
-                        A: ToDos
-                           * Todo: Creating a Jenkins instance
-                           * Todo: Configuring git related plugins
-                           * Todo: Setting up a CodeQL instance on Same Jenkins instance or other instance. 
-                           * Todo: Development of specific script for particular code scanning/language.
-                           * Todo: Setting up a pipeline connecting git, Jenkins and CodeQL (with 'pool SCM' option)
-                           * Todo: Run Jenkins job and fine tone the CI/CD pipeline.
-                           * Todo: Check the possibility of running as a CodeQL container. 
+ 1. Download the CodeQL CLI zip package
+```
+    https://github.com/github/codeql-cli-binaries/releases/download/v2.7.1/codeql-linux64.zip
+```
+2. Install zip tool and unzip the binary.
 
-                        B: User action post implementation of CI/CD
-                           * Commit code to the repository 
-                           * Check the build status once the build completed.
-                           * Check the Console output if in case of any errors. 
+3. Run codeql binary 
 
-                    2. With cli mode
-                          A: ToDos
-                           * Todo: Installing a CodeQL in the host.
-                           * Todo: Setting up a CodeDB and QL query files (each for different language)
-                           * Todo: Execute the query against the contents in Code DB
+```
+ ./codeql
+```
+below output will confirm the installation of codeql
+```
+Usage: codeql <command> <argument>...
+Create and query CodeQL databases, or work with the QL language.
 
-                          B: User action post implementation of Command line installation. 
-                           * Dump the code to be tested in CodeDB 
-                           * Create Query file
-                           * Execute CodeQL tool via command line  with Query file and code db directory as argument.
+GitHub makes this program freely available for the analysis of open-source software and certain other uses, but it is not itself free software. Type codeql
+--license to see the license terms.
 
-                    3. As an extension (in IDE)
-                          A: ToDos
-                          * Todo: Install VSCode/CodeQL plugin
-                          * Todo: Install and configure CodeQL plugin-cli for getting output through command line in
-                          * Todo: Connect code database with VSCode
-                          * Todo: Write/run the query using run query space in provided by the plugin in ide.
-                        
-                          B: User action post implementation of VSCode plugin.                         
-                          * Connect the code Directory to VSCode using QL plugin
-                          * Run the script
+      --license              Show the license terms for the CodeQL toolchain.
+Common options:
+  -h, --help                 Show this help text.
+  -v, --verbose              Incrementally increase the number of progress messages printed.
+  -q, --quiet                Incrementally decrease the number of progress messages printed.
+Some advanced options have been hidden; try --help -v for a fuller view.
+Commands:
+  query     Compile and execute QL code.
+  bqrs      Get information from .bqrs files.
+  database  Create, analyze and process CodeQL databases.
+  dataset   [Plumbing] Work with raw QL datasets.
+  test      Execute QL unit tests.
+  resolve   [Deep plumbing] Helper commands to resolve disk locations etc.
+  execute   [Deep plumbing] Low-level commands that need special JVM options.
+  version   Show the version of the CodeQL toolchain.
+  generate  Commands that generate useful output.
+  github    Commands useful for interacting with the GitHub API through CodeQL.
+  pack      [Experimental] Commands to manage QL packages.
 
-* How do one configure CodeQL
+```
+4. Create a new CodeQL directory
 
-                   1. List of configuration files
+5. clone codeql-repo<br>
+	https://github.com/github/codeql
 
-                   2. Plans/ideas on extending functionality by writing extra rules
 
- 
 
 #### 2.  Besman integration           
 
