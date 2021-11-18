@@ -119,7 +119,7 @@ Please refer below link for extended reading.
 [CodeQL for Visual Studio Code : more info](https://codeql.github.com/docs/codeql-for-visual-studio-code/setting-up-codeql-in-visual-studio-code/)
 
 ## CI-CD  set up: [Single instance approach]
-	1. Instance with below app/language installed: 
+	1. Instance with below app/language will be installed: 
 		1. java-1.8*
 		1. Jenkins
 		2. Git 
