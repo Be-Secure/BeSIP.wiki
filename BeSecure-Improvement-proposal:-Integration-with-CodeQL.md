@@ -1,8 +1,24 @@
-
-End Objective:
-              Create an env with CodeQL (BeSman env)
-
-### Main Content:
+| Study of CodeQL    |                       |                           |                                                                          |                                                                          |
+| ------------------ | --------------------- | ------------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+|                    | Different CodeQL form |                           |                                                                          |                                                                          |
+|                    |                       | CLI form                  |                                                                          |                                                                          |
+|                    |                       |                           | How one can set up the CLI                                               |                                                                          |
+|                    |                       |                           |                                                                          | How to install application                                               |
+|                    |                       |                           |                                                                          | How to configure                                                         |
+|                    |                       | VScode \[as plugin\]      |                                                                          |                                                                          |
+|                    |                       |                           | How one set up codeql as plugin                                          | How one set up codeql as plugin                                          |
+|                    |                       | CI-CD (CLI + CI/CD tools) |                                                                          |                                                                          |
+|                    |                       |                           | How one set up codeql in Continuous integration and delivery/deployment. | How one set up codeql in Continuous integration and delivery/deployment. |
+| BeSman integration | Different CodeQL form |                           |                                                                          |                                                                          |
+|                    |                       | CLI form                  |                                                                          |                                                                          |
+|                    |                       |                           | Integrate VSCode tool while setting up BeSman environment.               | status: done                                                             |
+|                    |                       |                           | Perform command line install of CodeQL plugin                            | status: hold                                                             |
+|                    |                       | Plugin                    | Download and install CodeQL and related repos.                           | status: done                                                             |
+|                    |                       |                           | Create ansible playbook for above activity.                              | status: done                                                             |
+|                    |                       |                           | Integrate the same with bes tool                                         | status: ongoing                                                          |
+|                    |                       |                           | Testing and release                                                      |                                                                          |
+|                    |                       | CI-CD                     | script for setting up codeql tool set up in sever                        | status: done                                                             |
+|                    |                       |                           | \[general\] packing other tools for CI CD                                | status: ongoing                                                          |
 
 #### 1 .  Study of CodeQL
 
