@@ -136,24 +136,25 @@ Please refer below link for extended reading.
 
 #### 2.  BeSman integration           
 
-            I) How to bring up CodeQL inside BeSman
+ I) How to bring up CodeQL inside BeSman
 
-                   1. As plugin
-                         * Integrate VSCode tool while setting up BeSman environment.
-                         * Perform command line install of CodeQL plugin 
+1. As plugin
+ * Integrate VSCode tool while setting up BeSman environment. `done`
+ * Perform command line install of CodeQL plugin `hold`
 
-                   2. With cli
-                        * Download and install CodeQL and related repos.
-                        * Initialize The Database [shell script]
-                        * analyze the database [shell script]
-                        * Provide command for publish the playbook
+2. With cli
+  * Download and install CodeQL and related repos. ```done```
+  * Create ansible playbook for above activity. `done`
+  * Integrate the same with bes tool. `done`
+  * Testing and release `ongoing`
 
-                   3. As ci/cd
-                        * Extended version of cli mode
-                        * Along with cli mode configuration, there will be, 
-                              a. Jenkins [with plugin: Github]
-                              b. git
-                        * Integration should be set up by user. 
+
+  3. As ci/cd
+   * Extended version of cli mode
+   * Along with cli mode configuration, there will be, 
+       a. Jenkins [with plugin: Github]
+       b. git
+   * Integration should be set up by user. 
 
 
   
