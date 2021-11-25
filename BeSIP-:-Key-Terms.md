@@ -19,7 +19,7 @@ Key Teams related with BeSIP:
 
 ### bes-ql prefix 
 
-This will indicate the bes environment with with codeQL scanner tool installed. 
-While using this environment user will get environment with bes environment provision tool and a CodeQL scanner
-```bes-ql-javaspring-dev```
+* This will indicate the bes environment with with codeQL scanner tool installed. 
+* While using this environment user will get environment with bes environment provision tool and a CodeQL scanner
+* eg. ```bes-ql-javaspring-dev```
 
